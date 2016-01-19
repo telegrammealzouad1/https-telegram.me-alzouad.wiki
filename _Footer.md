@@ -1,0 +1,28 @@
+" login " : " telegramshaman " ,
+     " id " : 16778864 ,
+     " url " : " https://api.github.com/orgs/telegramshaman " ,
+     " repos_url " : " https://api.github.com/orgs/telegramshaman/repos " ,
+     " events_url " : " https://api.github.com/orgs/telegramshaman/events " ,
+     " members_url " : " https://api.github.com/orgs/telegramshaman/members{/member} " ,
+     " public_members_url " : " https://api.github.com/orgs/telegramshaman/public_members{/member} " ,
+     " avatar_url " : " https://avatars.githubusercontent.com/u/16778864?v=3 " ,
+     " description " : null
+  }،
+  "المرسل": {
+     " login " : " salmanzz " ,
+     " id " : 5666973 ,
+     " avatar_url " : " https://avatars.githubusercontent.com/u/5666973?v=3 " ,
+     " gravatar_id " : " " ,
+     " url " : " https://api.github.com/users/salmanzz " ,
+     " html_url " : " https://github.com/salmanzz " ,
+     " followers_url " : " https://api.github.com/users/salmanzz/followers " ,
+     " following_url " : " https://api.github.com/users/salmanzz/following{/other_user} " ,
+     " gists_url " : " https://api.github.com/users/salmanzz/gists{/gist_id} " ,
+     " starred_url " : " https://api.github.com/users/salmanzz/starred{/owner}{/repo} " ,
+     " subscriptions_url " : " https://api.github.com/users/salmanzz/subscriptions " ,
+     " organizations_url " : " https://api.github.com/users/salmanzz/orgs " ,
+     " repos_url " : " https://api.github.com/users/salmanzz/repos " ,
+     " events_url " : " https://api.github.com/users/salmanzz/events{/privacy} " ,
+     " received_events_url " : " https://api.github.com/users/salmanzz/received_events " ,
+     " type " : " User " ,
+     " site_admin " : false
